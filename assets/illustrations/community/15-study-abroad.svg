@@ -1,0 +1,171 @@
+<svg width="1400" height="1400" viewBox="0 0 1400 1400" fill="none"
+xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Weareone — Study Abroad</title>
+  <desc id="desc">Kitob, universitet binosi va diplom elementi tasvirlangan professional SVG illustratsiya.</desc>
+
+  <defs>
+    <linearGradient id="brandGradient" x1="170" y1="150" x2="1230" y2="1240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0A8CFF"/>
+      <stop offset="0.38" stop-color="#245BFF"/>
+      <stop offset="0.63" stop-color="#6F2BFF"/>
+      <stop offset="0.83" stop-color="#FF3FA4"/>
+      <stop offset="1" stop-color="#FF9800"/>
+    </linearGradient>
+
+    <linearGradient id="coolGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#16B5FF"/>
+      <stop offset="0.52" stop-color="#245BFF"/>
+      <stop offset="1" stop-color="#6F2BFF"/>
+    </linearGradient>
+
+    <linearGradient id="warmGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FF3FA4"/>
+      <stop offset="0.58" stop-color="#FF6A00"/>
+      <stop offset="1" stop-color="#FFB000"/>
+    </linearGradient>
+
+    <radialGradient id="softAura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(700 700) rotate(90) scale(600)">
+      <stop stop-color="#6F2BFF" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#245BFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FF9800" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="shadow" x="-35%" y="-35%" width="170%" height="170%">
+      <feDropShadow dx="0" dy="28" stdDeviation="30" flood-color="#24105E" flood-opacity="0.18"/>
+    </filter>
+
+    <filter id="cardShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#2A1762" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <circle cx="700" cy="700" r="600" fill="url(#softAura)"/>
+  <circle cx="700" cy="700" r="515" stroke="#6F2BFF" stroke-opacity="0.10" stroke-width="3"/>
+  <circle cx="700" cy="700" r="555" stroke="#FF8A00" stroke-opacity="0.10" stroke-width="3" stroke-dasharray="14 24"/>
+  <ellipse cx="700" cy="1145" rx="520" ry="82" fill="#6F2BFF" fill-opacity="0.09"/>
+
+  <!-- main university card -->
+  <g filter="url(#shadow)">
+    <rect x="255" y="210" width="890" height="735" rx="92" fill="#FFFFFF"/>
+    <rect x="295" y="250" width="810" height="655" rx="68" fill="#F8FAFF"/>
+
+    <!-- sky -->
+    <rect x="335" y="290" width="730" height="220" rx="48" fill="url(#brandGradient)"/>
+
+    <!-- university building -->
+    <g filter="url(#cardShadow)">
+      <path d="M430 540L700 365L970 540H430Z" fill="#FFFFFF"/>
+      <rect x="465" y="540" width="470" height="235" rx="22" fill="#FFFFFF"/>
+
+      <!-- columns -->
+      <rect x="515" y="555" width="52" height="175" rx="12" fill="#EAF0FF"/>
+      <rect x="610" y="555" width="52" height="175" rx="12" fill="#F3ECFF"/>
+      <rect x="705" y="555" width="52" height="175" rx="12" fill="#EAF0FF"/>
+      <rect x="800" y="555" width="52" height="175" rx="12" fill="#F3ECFF"/>
+
+      <!-- door -->
+      <rect x="650" y="650" width="100" height="125" rx="18" fill="url(#coolGradient)"/>
+
+      <!-- pediment symbol -->
+      <circle cx="700" cy="505" r="38" fill="#EEF3FF"/>
+      <path d="M678 510L700 488L722 510V528H678V510Z" fill="#176BFF"/>
+      <path d="M670 514L700 484L730 514" stroke="#6F2BFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- steps -->
+      <rect x="440" y="775" width="520" height="28" rx="14" fill="#E5EAF5"/>
+      <rect x="465" y="810" width="470" height="24" rx="12" fill="#D8DEEC"/>
+    </g>
+
+    <!-- info card -->
+    <g filter="url(#cardShadow)">
+      <rect x="390" y="820" width="620" height="120" rx="38" fill="#FFFFFF"/>
+      <circle cx="450" cy="880" r="34" fill="#EEF5FF"/>
+      <path d="M436 880L446 890L466 870" stroke="#176BFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="515" y="850" width="230" height="22" rx="11" fill="#27315B"/>
+      <rect x="515" y="892" width="170" height="16" rx="8" fill="#A7B1CA"/>
+      <circle cx="935" cy="880" r="30" fill="url(#warmGradient)"/>
+      <path d="M923 880L933 890L952 871" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- student -->
+  <g transform="translate(95 675)" filter="url(#shadow)">
+    <ellipse cx="260" cy="470" rx="185" ry="38" fill="#6F2BFF" fill-opacity="0.10"/>
+
+    <circle cx="260" cy="105" r="94" fill="#EEF5FF"/>
+    <circle cx="260" cy="108" r="68" fill="#8A5A3C"/>
+    <path d="M198 98C202 38 310 33 322 95C294 70 233 67 198 98Z" fill="#23243B"/>
+
+    <rect x="238" y="170" width="44" height="54" rx="20" fill="#8A5A3C"/>
+    <path d="M105 430C111 292 153 214 260 214C367 214 409 292 415 430Z" fill="url(#coolGradient)"/>
+    <path d="M260 225L311 360L260 420L209 360Z" fill="#FFFFFF" fill-opacity="0.18"/>
+
+    <!-- arms -->
+    <path d="M155 295C116 335 102 380 112 420" stroke="#8A5A3C" stroke-width="50" stroke-linecap="round"/>
+    <path d="M365 290C425 300 470 332 510 370" stroke="#8A5A3C" stroke-width="50" stroke-linecap="round"/>
+    <circle cx="518" cy="378" r="25" fill="#8A5A3C"/>
+
+    <!-- legs -->
+    <path d="M218 422L201 548" stroke="#27315B" stroke-width="64" stroke-linecap="round"/>
+    <path d="M302 422L319 548" stroke="#27315B" stroke-width="64" stroke-linecap="round"/>
+    <path d="M168 548H233" stroke="#151A32" stroke-width="32" stroke-linecap="round"/>
+    <path d="M287 548H352" stroke="#151A32" stroke-width="32" stroke-linecap="round"/>
+
+    <!-- backpack -->
+    <rect x="82" y="245" width="86" height="130" rx="28" fill="url(#warmGradient)"/>
+    <path d="M103 245V225C103 211 114 200 128 200H133C147 200 158 211 158 225V245"
+          stroke="#FF8A00" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <!-- open book -->
+  <g transform="translate(850 965)" filter="url(#shadow)">
+    <path d="M0 0C95 -34 180 -10 225 40V180C175 130 90 112 0 145V0Z" fill="#FFFFFF"/>
+    <path d="M450 0C355 -34 270 -10 225 40V180C275 130 360 112 450 145V0Z" fill="#FFFFFF"/>
+    <path d="M225 40V180" stroke="#D9DEEA" stroke-width="10" stroke-linecap="round"/>
+
+    <path d="M35 45C100 25 150 29 190 50" stroke="#176BFF" stroke-opacity="0.45" stroke-width="12" stroke-linecap="round"/>
+    <path d="M35 85C100 65 150 69 190 90" stroke="#6F2BFF" stroke-opacity="0.35" stroke-width="12" stroke-linecap="round"/>
+    <path d="M260 50C300 29 350 25 415 45" stroke="#FF3FA4" stroke-opacity="0.45" stroke-width="12" stroke-linecap="round"/>
+    <path d="M260 90C300 69 350 65 415 85" stroke="#FF8A00" stroke-opacity="0.45" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <!-- diploma -->
+  <g transform="translate(970 300) rotate(10)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="260" height="180" rx="34" fill="#FFFFFF"/>
+    <rect x="35" y="35" width="190" height="24" rx="12" fill="#27315B"/>
+    <rect x="55" y="78" width="150" height="16" rx="8" fill="#A7B1CA"/>
+    <rect x="75" y="112" width="110" height="14" rx="7" fill="#C3CBD9"/>
+
+    <circle cx="210" cy="145" r="34" fill="url(#warmGradient)"/>
+    <path d="M192 168L202 145L216 160L228 138L238 168" fill="#FF8A00"/>
+  </g>
+
+  <!-- graduation cap badge -->
+  <g filter="url(#cardShadow)">
+    <circle cx="205" cy="315" r="102" fill="#FFFFFF"/>
+    <circle cx="205" cy="315" r="78" fill="#EEF5FF"/>
+    <path d="M145 302L205 272L265 302L205 332L145 302Z" fill="url(#coolGradient)"/>
+    <path d="M168 317V344C168 360 186 372 205 372C224 372 242 360 242 344V317"
+          stroke="#176BFF" stroke-width="14" stroke-linecap="round"/>
+    <path d="M265 302V348" stroke="#6F2BFF" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="265" cy="354" r="10" fill="#FF8A00"/>
+  </g>
+
+  <!-- travel path -->
+  <path d="M560 935C690 870 820 840 930 865"
+        stroke="url(#brandGradient)" stroke-width="18" stroke-linecap="round" stroke-dasharray="20 24"/>
+  <circle cx="560" cy="935" r="16" fill="#FFFFFF" stroke="#176BFF" stroke-width="8"/>
+  <circle cx="930" cy="865" r="16" fill="#FFFFFF" stroke="#FF8A00" stroke-width="8"/>
+
+  <!-- decorative particles -->
+  <g>
+    <circle cx="210" cy="1170" r="12" fill="#16B5FF" fill-opacity="0.65"/>
+    <circle cx="1210" cy="780" r="11" fill="#FF3FA4" fill-opacity="0.62"/>
+    <circle cx="1040" cy="1200" r="14" fill="#FF8A00" fill-opacity="0.62"/>
+    <circle cx="165" cy="650" r="10" fill="#6F2BFF" fill-opacity="0.58"/>
+    <path d="M250 185L266 169M250 169L266 185" stroke="#176BFF" stroke-width="9" stroke-linecap="round"/>
+    <path d="M1160 205L1176 189M1160 189L1176 205" stroke="#FF8A00" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>

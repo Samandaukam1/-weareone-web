@@ -1,0 +1,172 @@
+<svg width="1400" height="1400" viewBox="0 0 1400 1400" fill="none"
+xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Weareone — New Friendship</title>
+  <desc id="desc">Turli madaniyat vakillarining qo‘l berib ko‘rishishi tasvirlangan professional SVG illustratsiya.</desc>
+
+  <defs>
+    <linearGradient id="brandGradient" x1="180" y1="150" x2="1220" y2="1230" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0A8CFF"/>
+      <stop offset="0.38" stop-color="#245BFF"/>
+      <stop offset="0.63" stop-color="#6F2BFF"/>
+      <stop offset="0.83" stop-color="#FF3FA4"/>
+      <stop offset="1" stop-color="#FF9800"/>
+    </linearGradient>
+
+    <linearGradient id="coolGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#16B5FF"/>
+      <stop offset="0.52" stop-color="#245BFF"/>
+      <stop offset="1" stop-color="#6F2BFF"/>
+    </linearGradient>
+
+    <linearGradient id="warmGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FF3FA4"/>
+      <stop offset="0.58" stop-color="#FF6A00"/>
+      <stop offset="1" stop-color="#FFB000"/>
+    </linearGradient>
+
+    <radialGradient id="softAura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(700 700) rotate(90) scale(600)">
+      <stop stop-color="#6F2BFF" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#245BFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FF9800" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="shadow" x="-35%" y="-35%" width="170%" height="170%">
+      <feDropShadow dx="0" dy="28" stdDeviation="30" flood-color="#24105E" flood-opacity="0.18"/>
+    </filter>
+
+    <filter id="cardShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#2A1762" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <circle cx="700" cy="700" r="600" fill="url(#softAura)"/>
+  <circle cx="700" cy="700" r="515" stroke="#6F2BFF" stroke-opacity="0.10" stroke-width="3"/>
+  <circle cx="700" cy="700" r="555" stroke="#FF8A00" stroke-opacity="0.10" stroke-width="3" stroke-dasharray="14 24"/>
+  <ellipse cx="700" cy="1130" rx="500" ry="78" fill="#6F2BFF" fill-opacity="0.09"/>
+
+  <!-- cultural backdrop cards -->
+  <g filter="url(#cardShadow)">
+    <rect x="165" y="230" width="330" height="210" rx="48" fill="#FFFFFF"/>
+    <rect x="190" y="255" width="280" height="160" rx="34" fill="#EEF5FF"/>
+    <circle cx="255" cy="335" r="38" fill="#176BFF"/>
+    <path d="M238 335L250 347L274 323" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="315" y="305" width="110" height="22" rx="11" fill="#27315B"/>
+    <rect x="315" y="345" width="85" height="16" rx="8" fill="#A7B1CA"/>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="905" y="230" width="330" height="210" rx="48" fill="#FFFFFF"/>
+    <rect x="930" y="255" width="280" height="160" rx="34" fill="#FFF2E5"/>
+    <circle cx="995" cy="335" r="38" fill="#FF8A00"/>
+    <path d="M978 335L990 347L1014 323" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1055" y="305" width="110" height="22" rx="11" fill="#27315B"/>
+    <rect x="1055" y="345" width="85" height="16" rx="8" fill="#A7B1CA"/>
+  </g>
+
+  <!-- left person -->
+  <g transform="translate(120 410)" filter="url(#shadow)">
+    <ellipse cx="290" cy="650" rx="205" ry="42" fill="#6F2BFF" fill-opacity="0.10"/>
+
+    <circle cx="280" cy="140" r="106" fill="#EEF5FF"/>
+    <circle cx="280" cy="142" r="78" fill="#8A5A3C"/>
+    <path d="M207 132C212 62 340 56 353 129C320 99 248 96 207 132Z" fill="#23243B"/>
+
+    <rect x="254" y="208" width="52" height="64" rx="23" fill="#8A5A3C"/>
+    <path d="M105 555C112 390 163 262 280 262C397 262 448 390 455 555Z" fill="url(#coolGradient)"/>
+    <path d="M280 274L339 430L280 545L221 430Z" fill="#FFFFFF" fill-opacity="0.18"/>
+
+    <!-- left arm -->
+    <path d="M160 355C122 405 109 465 122 520" stroke="#8A5A3C" stroke-width="58" stroke-linecap="round"/>
+
+    <!-- handshake arm -->
+    <path d="M408 350C490 363 545 408 607 458" stroke="#8A5A3C" stroke-width="58" stroke-linecap="round"/>
+
+    <!-- legs -->
+    <path d="M230 545L210 700" stroke="#27315B" stroke-width="74" stroke-linecap="round"/>
+    <path d="M330 545L350 700" stroke="#27315B" stroke-width="74" stroke-linecap="round"/>
+    <path d="M172 700H248" stroke="#151A32" stroke-width="36" stroke-linecap="round"/>
+    <path d="M315 700H392" stroke="#151A32" stroke-width="36" stroke-linecap="round"/>
+  </g>
+
+  <!-- right person -->
+  <g transform="translate(760 410)" filter="url(#shadow)">
+    <ellipse cx="290" cy="650" rx="205" ry="42" fill="#6F2BFF" fill-opacity="0.10"/>
+
+    <circle cx="280" cy="140" r="106" fill="#FFF2E5"/>
+    <circle cx="280" cy="142" r="78" fill="#E8B78F"/>
+    <path d="M204 138C198 68 348 52 358 132C328 96 245 93 204 138Z" fill="#50322D"/>
+
+    <rect x="254" y="208" width="52" height="64" rx="23" fill="#E8B78F"/>
+    <path d="M105 555C112 390 163 262 280 262C397 262 448 390 455 555Z" fill="url(#warmGradient)"/>
+    <path d="M280 274L339 430L280 545L221 430Z" fill="#FFFFFF" fill-opacity="0.18"/>
+
+    <!-- right arm -->
+    <path d="M405 355C443 405 456 465 443 520" stroke="#E8B78F" stroke-width="58" stroke-linecap="round"/>
+
+    <!-- handshake arm -->
+    <path d="M152 350C70 363 15 408 -47 458" stroke="#E8B78F" stroke-width="58" stroke-linecap="round"/>
+
+    <!-- legs -->
+    <path d="M230 545L210 700" stroke="#27315B" stroke-width="74" stroke-linecap="round"/>
+    <path d="M330 545L350 700" stroke="#27315B" stroke-width="74" stroke-linecap="round"/>
+    <path d="M172 700H248" stroke="#151A32" stroke-width="36" stroke-linecap="round"/>
+    <path d="M315 700H392" stroke="#151A32" stroke-width="36" stroke-linecap="round"/>
+  </g>
+
+  <!-- handshake center -->
+  <g filter="url(#cardShadow)">
+    <circle cx="700" cy="868" r="120" fill="#FFFFFF"/>
+    <circle cx="700" cy="868" r="94" fill="#F7F8FF"/>
+
+    <path d="M600 844C631 823 660 827 689 851L718 875C733 888 755 886 769 872L786 855"
+          stroke="#8A5A3C" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M800 844C769 823 740 827 711 851L682 875C667 888 645 886 631 872L614 855"
+          stroke="#E8B78F" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path d="M669 896L700 923L731 896"
+          stroke="url(#brandGradient)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- friendship heart -->
+  <g filter="url(#cardShadow)">
+    <circle cx="700" cy="250" r="110" fill="#FFFFFF"/>
+    <circle cx="700" cy="250" r="86" fill="#FFF0F7"/>
+    <path d="M700 304C684 289 629 255 629 208C629 180 651 159 678 159C690 159 701 164 709 174C718 164 729 159 741 159C768 159 790 180 790 208C790 255 735 289 719 304L709 313L700 304Z"
+          fill="url(#brandGradient)"/>
+  </g>
+
+  <!-- cultural exchange bubbles -->
+  <g filter="url(#cardShadow)">
+    <rect x="180" y="900" width="300" height="150" rx="46" fill="#FFFFFF"/>
+    <circle cx="245" cy="975" r="34" fill="#EEF5FF"/>
+    <path d="M231 975L241 985L261 965" stroke="#176BFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="300" y="945" width="120" height="22" rx="11" fill="#27315B"/>
+    <rect x="300" y="985" width="90" height="16" rx="8" fill="#A7B1CA"/>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="920" y="900" width="300" height="150" rx="46" fill="#FFFFFF"/>
+    <circle cx="985" cy="975" r="34" fill="#FFF2E5"/>
+    <path d="M971 975L981 985L1001 965" stroke="#FF8A00" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1040" y="945" width="120" height="22" rx="11" fill="#27315B"/>
+    <rect x="1040" y="985" width="90" height="16" rx="8" fill="#A7B1CA"/>
+  </g>
+
+  <!-- connection arcs -->
+  <path d="M465 390C550 315 620 290 700 285"
+        stroke="#176BFF" stroke-width="16" stroke-linecap="round" stroke-dasharray="18 22"/>
+  <path d="M935 390C850 315 780 290 700 285"
+        stroke="#FF8A00" stroke-width="16" stroke-linecap="round" stroke-dasharray="18 22"/>
+
+  <!-- decorative particles -->
+  <g>
+    <circle cx="210" cy="1120" r="12" fill="#16B5FF" fill-opacity="0.65"/>
+    <circle cx="1190" cy="1120" r="14" fill="#FF8A00" fill-opacity="0.62"/>
+    <circle cx="1240" cy="720" r="11" fill="#FF3FA4" fill-opacity="0.62"/>
+    <circle cx="170" cy="720" r="10" fill="#6F2BFF" fill-opacity="0.58"/>
+    <path d="M245 180L261 164M245 164L261 180" stroke="#176BFF" stroke-width="9" stroke-linecap="round"/>
+    <path d="M1160 180L1176 164M1160 164L1176 180" stroke="#FF8A00" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>

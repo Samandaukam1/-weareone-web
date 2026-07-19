@@ -1,0 +1,149 @@
+<svg width="1400" height="1400" viewBox="0 0 1400 1400" fill="none"
+xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Weareone — Where Are You From?</title>
+  <desc id="desc">Inson, tug‘ilgan mamlakat xaritasi va yurak belgisi tasvirlangan professional SVG illustratsiya.</desc>
+
+  <defs>
+    <linearGradient id="brandGradient" x1="210" y1="180" x2="1180" y2="1190" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0A8CFF"/>
+      <stop offset="0.38" stop-color="#245BFF"/>
+      <stop offset="0.63" stop-color="#6F2BFF"/>
+      <stop offset="0.83" stop-color="#FF3FA4"/>
+      <stop offset="1" stop-color="#FF9800"/>
+    </linearGradient>
+
+    <linearGradient id="coolGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#16B5FF"/>
+      <stop offset="0.52" stop-color="#245BFF"/>
+      <stop offset="1" stop-color="#6F2BFF"/>
+    </linearGradient>
+
+    <linearGradient id="warmGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FF3FA4"/>
+      <stop offset="0.58" stop-color="#FF6A00"/>
+      <stop offset="1" stop-color="#FFB000"/>
+    </linearGradient>
+
+    <radialGradient id="softAura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(700 700) rotate(90) scale(585)">
+      <stop stop-color="#6F2BFF" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#245BFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FF9800" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="shadow" x="-35%" y="-35%" width="170%" height="170%">
+      <feDropShadow dx="0" dy="28" stdDeviation="30" flood-color="#24105E" flood-opacity="0.18"/>
+    </filter>
+
+    <filter id="cardShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#2A1762" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <!-- soft background -->
+  <circle cx="700" cy="700" r="585" fill="url(#softAura)"/>
+  <circle cx="700" cy="700" r="505" stroke="#6F2BFF" stroke-opacity="0.10" stroke-width="3"/>
+  <circle cx="700" cy="700" r="545" stroke="#FF8A00" stroke-opacity="0.10" stroke-width="3" stroke-dasharray="14 24"/>
+
+  <!-- connection path between person and homeland card -->
+  <path d="M420 760C575 690 705 610 842 514"
+        stroke="url(#brandGradient)" stroke-width="18" stroke-linecap="round" stroke-dasharray="20 24"/>
+  <circle cx="420" cy="760" r="18" fill="#FFFFFF" stroke="#176BFF" stroke-width="9"/>
+  <circle cx="842" cy="514" r="18" fill="#FFFFFF" stroke="#FF3FA4" stroke-width="9"/>
+
+  <!-- person -->
+  <g transform="translate(90 430)" filter="url(#shadow)">
+    <ellipse cx="310" cy="720" rx="215" ry="42" fill="#6F2BFF" fill-opacity="0.10"/>
+
+    <!-- head -->
+    <circle cx="300" cy="178" r="112" fill="#EEF5FF"/>
+    <circle cx="300" cy="180" r="82" fill="#B97C53"/>
+    <path d="M224 169C229 92 365 86 379 166C345 131 270 128 224 169Z" fill="#292A40"/>
+
+    <!-- neck -->
+    <rect x="270" y="246" width="60" height="72" rx="25" fill="#B97C53"/>
+
+    <!-- body -->
+    <path d="M112 622C120 430 177 302 300 302C423 302 480 430 488 622Z" fill="url(#coolGradient)"/>
+    <path d="M300 313L364 487L300 615L236 487Z" fill="#FFFFFF" fill-opacity="0.18"/>
+
+    <!-- left arm -->
+    <path d="M170 405C119 462 101 533 118 600" stroke="#B97C53" stroke-width="62" stroke-linecap="round"/>
+
+    <!-- right arm pointing to map -->
+    <path d="M422 392C500 394 560 354 620 304" stroke="#B97C53" stroke-width="62" stroke-linecap="round"/>
+    <circle cx="630" cy="295" r="32" fill="#B97C53"/>
+
+    <!-- legs -->
+    <path d="M240 612L213 770" stroke="#27315B" stroke-width="76" stroke-linecap="round"/>
+    <path d="M360 612L388 770" stroke="#27315B" stroke-width="76" stroke-linecap="round"/>
+    <path d="M169 770H250" stroke="#151A32" stroke-width="38" stroke-linecap="round"/>
+    <path d="M350 770H431" stroke="#151A32" stroke-width="38" stroke-linecap="round"/>
+  </g>
+
+  <!-- homeland map card -->
+  <g filter="url(#shadow)">
+    <rect x="760" y="255" width="480" height="650" rx="76" fill="#FFFFFF"/>
+    <rect x="792" y="287" width="416" height="586" rx="58" fill="#F8FAFF"/>
+
+    <!-- title strips -->
+    <rect x="844" y="335" width="245" height="26" rx="13" fill="#27315B"/>
+    <rect x="898" y="380" width="138" height="18" rx="9" fill="#A7B1CA"/>
+
+    <!-- stylized homeland map -->
+    <g filter="url(#cardShadow)">
+      <path d="M916 478C960 441 1025 448 1054 491C1079 527 1058 556 1087 582C1114 606 1158 593 1171 632C1185 675 1147 710 1105 707C1071 705 1053 737 1017 746C975 757 948 722 919 700C890 678 843 676 831 635C819 593 856 565 878 537C894 517 896 494 916 478Z"
+            fill="url(#brandGradient)"/>
+      <path d="M971 527C990 510 1018 514 1032 534C1045 553 1035 569 1050 582C1065 595 1088 588 1095 608C1101 630 1082 647 1061 646C1044 645 1035 661 1017 665C996 670 982 653 967 642C953 631 929 630 923 609C917 588 936 574 947 560C955 550 960 536 971 527Z"
+            fill="#FFFFFF" fill-opacity="0.9"/>
+    </g>
+
+    <!-- origin pin -->
+    <g filter="url(#cardShadow)">
+      <path d="M1027 535C1027 497 1058 466 1096 466C1134 466 1165 497 1165 535C1165 581 1096 646 1096 646C1096 646 1027 581 1027 535Z"
+            fill="#FF3FA4"/>
+      <circle cx="1096" cy="535" r="24" fill="#FFFFFF"/>
+    </g>
+
+    <!-- country chip -->
+    <rect x="860" y="785" width="280" height="58" rx="29" fill="#EEF2FA"/>
+    <circle cx="900" cy="814" r="18" fill="#176BFF"/>
+    <rect x="936" y="803" width="145" height="22" rx="11" fill="#7B86A3"/>
+  </g>
+
+  <!-- heart badge -->
+  <g filter="url(#cardShadow)">
+    <circle cx="1112" cy="970" r="112" fill="#FFFFFF"/>
+    <circle cx="1112" cy="970" r="88" fill="#FFF0F7"/>
+    <path d="M1112 1021C1097 1007 1043 974 1043 927C1043 900 1064 880 1090 880C1102 880 1112 885 1120 894C1128 885 1138 880 1150 880C1176 880 1197 900 1197 927C1197 974 1143 1007 1128 1021L1120 1028L1112 1021Z"
+          fill="url(#warmGradient)"/>
+  </g>
+
+  <!-- floating mini badges -->
+  <g transform="translate(830 1030)" filter="url(#cardShadow)">
+    <circle cx="82" cy="82" r="78" fill="#FFFFFF"/>
+    <circle cx="82" cy="82" r="64" fill="#EEF5FF"/>
+    <circle cx="82" cy="64" r="23" fill="#8A5A3C"/>
+    <path d="M47 121C51 91 66 81 82 81C98 81 113 91 117 121" fill="#176BFF"/>
+    <path d="M59 56C63 32 99 29 105 54C93 47 77 47 59 56Z" fill="#23243B"/>
+    <circle cx="137" cy="25" r="18" fill="#176BFF"/>
+    <path d="M129 25L135 31L146 19" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(1150 230)" filter="url(#cardShadow)">
+    <circle cx="74" cy="74" r="70" fill="#FFFFFF"/>
+    <circle cx="74" cy="74" r="57" fill="#FFF3E5"/>
+    <path d="M44 93C44 70 57 55 74 55C91 55 104 70 104 93V105H44V93Z" fill="#FF8A00"/>
+    <circle cx="74" cy="47" r="18" fill="#E8B78F"/>
+  </g>
+
+  <!-- decorative particles -->
+  <g>
+    <circle cx="220" cy="310" r="12" fill="#16B5FF" fill-opacity="0.65"/>
+    <circle cx="1240" cy="780" r="11" fill="#FF3FA4" fill-opacity="0.62"/>
+    <circle cx="760" cy="1110" r="14" fill="#FF8A00" fill-opacity="0.62"/>
+    <circle cx="320" cy="1130" r="10" fill="#6F2BFF" fill-opacity="0.58"/>
+    <path d="M250 1050L266 1034M250 1034L266 1050" stroke="#176BFF" stroke-width="9" stroke-linecap="round"/>
+    <path d="M1190 1080L1206 1064M1190 1064L1206 1080" stroke="#FF8A00" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>

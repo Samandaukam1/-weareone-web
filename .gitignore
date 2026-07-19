@@ -39,3 +39,12 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+.logo-backup-*/
+dist/
+.expo/
+.vercel/
+node_modules/
+.env
+.env.local
+.DS_Store

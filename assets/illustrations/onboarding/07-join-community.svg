@@ -1,0 +1,175 @@
+<svg width="1400" height="1400" viewBox="0 0 1400 1400" fill="none"
+xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Weareone — Join Community</title>
+  <desc id="desc">Ochiq eshik orqali iliq hamjamiyat davrasiga qo‘shilayotgan yangi inson tasvirlangan professional SVG illustratsiya.</desc>
+
+  <defs>
+    <linearGradient id="brandGradient" x1="190" y1="160" x2="1210" y2="1220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0A8CFF"/>
+      <stop offset="0.38" stop-color="#245BFF"/>
+      <stop offset="0.63" stop-color="#6F2BFF"/>
+      <stop offset="0.83" stop-color="#FF3FA4"/>
+      <stop offset="1" stop-color="#FF9800"/>
+    </linearGradient>
+
+    <linearGradient id="coolGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#16B5FF"/>
+      <stop offset="0.52" stop-color="#245BFF"/>
+      <stop offset="1" stop-color="#6F2BFF"/>
+    </linearGradient>
+
+    <linearGradient id="warmGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FF3FA4"/>
+      <stop offset="0.58" stop-color="#FF6A00"/>
+      <stop offset="1" stop-color="#FFB000"/>
+    </linearGradient>
+
+    <radialGradient id="softAura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(700 700) rotate(90) scale(590)">
+      <stop stop-color="#6F2BFF" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#245BFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FF9800" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="shadow" x="-35%" y="-35%" width="170%" height="170%">
+      <feDropShadow dx="0" dy="28" stdDeviation="30" flood-color="#24105E" flood-opacity="0.18"/>
+    </filter>
+
+    <filter id="cardShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#2A1762" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <!-- soft background -->
+  <circle cx="700" cy="700" r="590" fill="url(#softAura)"/>
+  <circle cx="700" cy="700" r="510" stroke="#6F2BFF" stroke-opacity="0.10" stroke-width="3"/>
+  <circle cx="700" cy="700" r="550" stroke="#FF8A00" stroke-opacity="0.10" stroke-width="3" stroke-dasharray="14 24"/>
+
+  <!-- ground -->
+  <ellipse cx="720" cy="1120" rx="500" ry="80" fill="#6F2BFF" fill-opacity="0.09"/>
+
+  <!-- open doorway -->
+  <g filter="url(#shadow)">
+    <rect x="760" y="250" width="360" height="720" rx="44" fill="#FFFFFF"/>
+    <rect x="800" y="290" width="280" height="640" rx="28" fill="url(#brandGradient)"/>
+
+    <!-- glowing open door -->
+    <path d="M800 290L970 352V870L800 930V290Z" fill="#FFFFFF" fill-opacity="0.95"/>
+    <path d="M800 290L970 352V870L800 930V290Z" stroke="#E8ECF7" stroke-width="8"/>
+    <circle cx="930" cy="620" r="14" fill="#FF8A00"/>
+
+    <!-- light beam -->
+    <path d="M970 352L1230 470V885L970 870V352Z" fill="url(#warmGradient)" fill-opacity="0.18"/>
+  </g>
+
+  <!-- community circle behind door -->
+  <g filter="url(#cardShadow)">
+    <circle cx="1025" cy="650" r="225" fill="#FFFFFF" fill-opacity="0.96"/>
+    <circle cx="1025" cy="650" r="190" fill="#F7F8FF"/>
+
+    <!-- people around circle -->
+    <g transform="translate(1025 490)">
+      <circle cx="0" cy="0" r="38" fill="#EAF3FF"/>
+      <circle cx="0" cy="-10" r="15" fill="#8A5A3C"/>
+      <path d="M-24 24C-20 4 -10 -2 0 -2C10 -2 20 4 24 24" fill="#176BFF"/>
+    </g>
+
+    <g transform="translate(1145 565)">
+      <circle cx="0" cy="0" r="38" fill="#FFF2E5"/>
+      <circle cx="0" cy="-10" r="15" fill="#E8B78F"/>
+      <path d="M-24 24C-20 4 -10 -2 0 -2C10 -2 20 4 24 24" fill="#FF8A00"/>
+    </g>
+
+    <g transform="translate(1148 735)">
+      <circle cx="0" cy="0" r="38" fill="#F3ECFF"/>
+      <circle cx="0" cy="-10" r="15" fill="#69422D"/>
+      <path d="M-24 24C-20 4 -10 -2 0 -2C10 -2 20 4 24 24" fill="#6F2BFF"/>
+    </g>
+
+    <g transform="translate(1025 810)">
+      <circle cx="0" cy="0" r="38" fill="#FFF0F7"/>
+      <circle cx="0" cy="-10" r="15" fill="#D59A72"/>
+      <path d="M-24 24C-20 4 -10 -2 0 -2C10 -2 20 4 24 24" fill="#FF3FA4"/>
+    </g>
+
+    <g transform="translate(905 735)">
+      <circle cx="0" cy="0" r="38" fill="#EAF8FF"/>
+      <circle cx="0" cy="-10" r="15" fill="#B97C53"/>
+      <path d="M-24 24C-20 4 -10 -2 0 -2C10 -2 20 4 24 24" fill="#16B5FF"/>
+    </g>
+
+    <g transform="translate(902 565)">
+      <circle cx="0" cy="0" r="38" fill="#F4EDFF"/>
+      <circle cx="0" cy="-10" r="15" fill="#8A5A3C"/>
+      <path d="M-24 24C-20 4 -10 -2 0 -2C10 -2 20 4 24 24" fill="#245BFF"/>
+    </g>
+
+    <!-- center welcome mark -->
+    <circle cx="1025" cy="650" r="78" fill="#FFFFFF"/>
+    <path d="M978 655C992 620 1013 616 1025 641C1037 616 1058 620 1072 655"
+          stroke="url(#brandGradient)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M993 684C1013 698 1037 698 1057 684"
+          stroke="#6F2BFF" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <!-- incoming person -->
+  <g transform="translate(120 430)" filter="url(#shadow)">
+    <ellipse cx="300" cy="700" rx="210" ry="42" fill="#6F2BFF" fill-opacity="0.10"/>
+
+    <!-- head -->
+    <circle cx="300" cy="165" r="108" fill="#EEF5FF"/>
+    <circle cx="300" cy="168" r="80" fill="#B97C53"/>
+    <path d="M227 157C231 84 362 78 375 154C342 122 270 119 227 157Z" fill="#292A40"/>
+
+    <!-- neck -->
+    <rect x="272" y="235" width="56" height="68" rx="24" fill="#B97C53"/>
+
+    <!-- body -->
+    <path d="M120 612C127 430 180 292 300 292C420 292 473 430 480 612Z" fill="url(#coolGradient)"/>
+    <path d="M300 305L360 472L300 600L240 472Z" fill="#FFFFFF" fill-opacity="0.18"/>
+
+    <!-- arms -->
+    <path d="M175 388C130 445 117 515 132 575" stroke="#B97C53" stroke-width="60" stroke-linecap="round"/>
+    <path d="M421 384C494 393 550 430 600 486" stroke="#B97C53" stroke-width="60" stroke-linecap="round"/>
+    <circle cx="610" cy="495" r="30" fill="#B97C53"/>
+
+    <!-- legs -->
+    <path d="M242 602L218 770" stroke="#27315B" stroke-width="76" stroke-linecap="round"/>
+    <path d="M358 602L383 770" stroke="#27315B" stroke-width="76" stroke-linecap="round"/>
+    <path d="M175 770H258" stroke="#151A32" stroke-width="38" stroke-linecap="round"/>
+    <path d="M345 770H428" stroke="#151A32" stroke-width="38" stroke-linecap="round"/>
+  </g>
+
+  <!-- joining path -->
+  <path d="M590 900C690 885 760 830 825 760"
+        stroke="url(#brandGradient)" stroke-width="20" stroke-linecap="round" stroke-dasharray="22 24"/>
+  <circle cx="590" cy="900" r="18" fill="#FFFFFF" stroke="#176BFF" stroke-width="9"/>
+  <circle cx="825" cy="760" r="18" fill="#FFFFFF" stroke="#FF8A00" stroke-width="9"/>
+
+  <!-- join button badge -->
+  <g filter="url(#cardShadow)">
+    <rect x="500" y="980" width="360" height="100" rx="50" fill="#FFFFFF"/>
+    <rect x="522" y="1002" width="316" height="56" rx="28" fill="url(#brandGradient)"/>
+    <circle cx="590" cy="1030" r="18" fill="#FFFFFF"/>
+    <path d="M590 1018V1042M578 1030H602" stroke="#6F2BFF" stroke-width="7" stroke-linecap="round"/>
+    <rect x="635" y="1018" width="150" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.92"/>
+  </g>
+
+  <!-- welcome spark -->
+  <g filter="url(#cardShadow)">
+    <circle cx="1195" cy="315" r="92" fill="#FFFFFF"/>
+    <circle cx="1195" cy="315" r="70" fill="#FFF0F7"/>
+    <path d="M1195 258L1208 296L1248 309L1208 322L1195 360L1182 322L1142 309L1182 296L1195 258Z"
+          fill="url(#warmGradient)"/>
+  </g>
+
+  <!-- decorative particles -->
+  <g>
+    <circle cx="210" cy="260" r="12" fill="#16B5FF" fill-opacity="0.65"/>
+    <circle cx="1240" cy="900" r="11" fill="#FF3FA4" fill-opacity="0.62"/>
+    <circle cx="1060" cy="1120" r="14" fill="#FF8A00" fill-opacity="0.62"/>
+    <circle cx="330" cy="1140" r="10" fill="#6F2BFF" fill-opacity="0.58"/>
+    <path d="M245 240L261 224M245 224L261 240" stroke="#176BFF" stroke-width="9" stroke-linecap="round"/>
+    <path d="M1170 1045L1186 1029M1170 1029L1186 1045" stroke="#FF8A00" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>

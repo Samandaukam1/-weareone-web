@@ -1,0 +1,189 @@
+<svg width="1400" height="1400" viewBox="0 0 1400 1400" fill="none"
+xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Weareone — Housing Support</title>
+  <desc id="desc">Uy kaliti, bino va yangi uy topgan foydalanuvchi tasvirlangan professional SVG illustratsiya.</desc>
+
+  <defs>
+    <linearGradient id="brandGradient" x1="170" y1="150" x2="1230" y2="1240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0A8CFF"/>
+      <stop offset="0.38" stop-color="#245BFF"/>
+      <stop offset="0.63" stop-color="#6F2BFF"/>
+      <stop offset="0.83" stop-color="#FF3FA4"/>
+      <stop offset="1" stop-color="#FF9800"/>
+    </linearGradient>
+
+    <linearGradient id="coolGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#16B5FF"/>
+      <stop offset="0.52" stop-color="#245BFF"/>
+      <stop offset="1" stop-color="#6F2BFF"/>
+    </linearGradient>
+
+    <linearGradient id="warmGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FF3FA4"/>
+      <stop offset="0.58" stop-color="#FF6A00"/>
+      <stop offset="1" stop-color="#FFB000"/>
+    </linearGradient>
+
+    <radialGradient id="softAura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(700 700) rotate(90) scale(600)">
+      <stop stop-color="#6F2BFF" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#245BFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FF9800" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="shadow" x="-35%" y="-35%" width="170%" height="170%">
+      <feDropShadow dx="0" dy="28" stdDeviation="30" flood-color="#24105E" flood-opacity="0.18"/>
+    </filter>
+
+    <filter id="cardShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#2A1762" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <circle cx="700" cy="700" r="600" fill="url(#softAura)"/>
+  <circle cx="700" cy="700" r="515" stroke="#6F2BFF" stroke-opacity="0.10" stroke-width="3"/>
+  <circle cx="700" cy="700" r="555" stroke="#FF8A00" stroke-opacity="0.10" stroke-width="3" stroke-dasharray="14 24"/>
+  <ellipse cx="700" cy="1145" rx="520" ry="82" fill="#6F2BFF" fill-opacity="0.09"/>
+
+  <!-- main housing card -->
+  <g filter="url(#shadow)">
+    <rect x="250" y="220" width="900" height="730" rx="92" fill="#FFFFFF"/>
+    <rect x="290" y="260" width="820" height="650" rx="68" fill="#F8FAFF"/>
+
+    <!-- sky panel -->
+    <rect x="330" y="300" width="740" height="220" rx="48" fill="url(#brandGradient)"/>
+    <circle cx="975" cy="365" r="44" fill="#FFFFFF" fill-opacity="0.22"/>
+    <path d="M957 365L970 378L996 352" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- buildings -->
+    <g>
+      <rect x="365" y="430" width="120" height="270" rx="18" fill="#FFFFFF"/>
+      <rect x="510" y="380" width="145" height="320" rx="18" fill="#EAF0FF"/>
+      <rect x="680" y="335" width="170" height="365" rx="20" fill="#FFFFFF"/>
+      <rect x="875" y="420" width="125" height="280" rx="18" fill="#EAF0FF"/>
+
+      <g fill="#176BFF" fill-opacity="0.25">
+        <rect x="395" y="470" width="28" height="28" rx="7"/>
+        <rect x="440" y="470" width="28" height="28" rx="7"/>
+        <rect x="395" y="520" width="28" height="28" rx="7"/>
+        <rect x="440" y="520" width="28" height="28" rx="7"/>
+
+        <rect x="545" y="430" width="30" height="30" rx="7"/>
+        <rect x="590" y="430" width="30" height="30" rx="7"/>
+        <rect x="545" y="485" width="30" height="30" rx="7"/>
+        <rect x="590" y="485" width="30" height="30" rx="7"/>
+
+        <rect x="720" y="390" width="32" height="32" rx="8"/>
+        <rect x="778" y="390" width="32" height="32" rx="8"/>
+        <rect x="720" y="448" width="32" height="32" rx="8"/>
+        <rect x="778" y="448" width="32" height="32" rx="8"/>
+
+        <rect x="905" y="465" width="26" height="26" rx="6"/>
+        <rect x="948" y="465" width="26" height="26" rx="6"/>
+        <rect x="905" y="512" width="26" height="26" rx="6"/>
+        <rect x="948" y="512" width="26" height="26" rx="6"/>
+      </g>
+    </g>
+
+    <!-- selected home card -->
+    <g filter="url(#cardShadow)">
+      <rect x="360" y="720" width="680" height="150" rx="44" fill="#FFFFFF"/>
+      <circle cx="435" cy="795" r="48" fill="#EEF5FF"/>
+      <path d="M400 795L435 763L470 795V833H400V795Z" fill="url(#coolGradient)"/>
+      <path d="M392 799L435 758L478 799" stroke="#176BFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="425" y="807" width="20" height="26" rx="5" fill="#FFFFFF"/>
+
+      <rect x="520" y="760" width="230" height="24" rx="12" fill="#27315B"/>
+      <rect x="520" y="807" width="175" height="18" rx="9" fill="#A7B1CA"/>
+
+      <circle cx="935" cy="795" r="34" fill="url(#warmGradient)"/>
+      <path d="M921 795L932 806L953 784" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- large key -->
+  <g transform="translate(945 930) rotate(-18)" filter="url(#shadow)">
+    <circle cx="0" cy="0" r="88" fill="#FFFFFF"/>
+    <circle cx="0" cy="0" r="60" stroke="url(#warmGradient)" stroke-width="26"/>
+    <rect x="48" y="-16" width="220" height="32" rx="16" fill="url(#warmGradient)"/>
+    <rect x="190" y="-16" width="28" height="72" rx="12" fill="url(#warmGradient)"/>
+    <rect x="238" y="-16" width="28" height="52" rx="12" fill="url(#warmGradient)"/>
+  </g>
+
+  <!-- user who found a home -->
+  <g transform="translate(90 670)" filter="url(#shadow)">
+    <ellipse cx="260" cy="470" rx="185" ry="38" fill="#6F2BFF" fill-opacity="0.10"/>
+
+    <circle cx="260" cy="105" r="94" fill="#EEF5FF"/>
+    <circle cx="260" cy="108" r="68" fill="#8A5A3C"/>
+    <path d="M198 98C202 38 310 33 322 95C294 70 233 67 198 98Z" fill="#23243B"/>
+
+    <rect x="238" y="170" width="44" height="54" rx="20" fill="#8A5A3C"/>
+    <path d="M105 430C111 292 153 214 260 214C367 214 409 292 415 430Z" fill="url(#coolGradient)"/>
+    <path d="M260 225L311 360L260 420L209 360Z" fill="#FFFFFF" fill-opacity="0.18"/>
+
+    <path d="M155 295C116 335 102 380 112 420" stroke="#8A5A3C" stroke-width="50" stroke-linecap="round"/>
+    <path d="M365 290C425 300 470 332 510 370" stroke="#8A5A3C" stroke-width="50" stroke-linecap="round"/>
+    <circle cx="518" cy="378" r="25" fill="#8A5A3C"/>
+
+    <path d="M218 422L201 548" stroke="#27315B" stroke-width="64" stroke-linecap="round"/>
+    <path d="M302 422L319 548" stroke="#27315B" stroke-width="64" stroke-linecap="round"/>
+    <path d="M168 548H233" stroke="#151A32" stroke-width="32" stroke-linecap="round"/>
+    <path d="M287 548H352" stroke="#151A32" stroke-width="32" stroke-linecap="round"/>
+  </g>
+
+  <!-- helper community member -->
+  <g transform="translate(890 710)" filter="url(#shadow)">
+    <ellipse cx="250" cy="430" rx="178" ry="36" fill="#6F2BFF" fill-opacity="0.10"/>
+
+    <circle cx="250" cy="100" r="90" fill="#FFF2E5"/>
+    <circle cx="250" cy="102" r="65" fill="#E8B78F"/>
+    <path d="M190 96C186 38 304 29 313 92C287 65 224 63 190 96Z" fill="#50322D"/>
+
+    <rect x="229" y="162" width="42" height="52" rx="19" fill="#E8B78F"/>
+    <path d="M105 395C111 270 150 204 250 204C350 204 389 270 395 395Z" fill="url(#warmGradient)"/>
+    <path d="M250 215L297 338L250 385L203 338Z" fill="#FFFFFF" fill-opacity="0.18"/>
+
+    <path d="M145 280C100 292 64 320 34 354" stroke="#E8B78F" stroke-width="48" stroke-linecap="round"/>
+    <circle cx="26" cy="362" r="24" fill="#E8B78F"/>
+    <path d="M355 285C394 324 408 365 398 402" stroke="#E8B78F" stroke-width="48" stroke-linecap="round"/>
+
+    <path d="M210 390L195 505" stroke="#27315B" stroke-width="60" stroke-linecap="round"/>
+    <path d="M290 390L305 505" stroke="#27315B" stroke-width="60" stroke-linecap="round"/>
+    <path d="M164 505H225" stroke="#151A32" stroke-width="30" stroke-linecap="round"/>
+    <path d="M275 505H336" stroke="#151A32" stroke-width="30" stroke-linecap="round"/>
+  </g>
+
+  <!-- connection path -->
+  <path d="M570 940C690 875 805 850 920 880"
+        stroke="url(#brandGradient)" stroke-width="18" stroke-linecap="round" stroke-dasharray="20 24"/>
+  <circle cx="570" cy="940" r="16" fill="#FFFFFF" stroke="#176BFF" stroke-width="8"/>
+  <circle cx="920" cy="880" r="16" fill="#FFFFFF" stroke="#FF8A00" stroke-width="8"/>
+
+  <!-- floating support badge -->
+  <g filter="url(#cardShadow)">
+    <circle cx="220" cy="310" r="100" fill="#FFFFFF"/>
+    <circle cx="220" cy="310" r="76" fill="#EEF5FF"/>
+    <path d="M181 310L220 274L259 310V350H181V310Z" fill="url(#coolGradient)"/>
+    <path d="M172 314L220 268L268 314" stroke="#176BFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="208" y="323" width="24" height="27" rx="5" fill="#FFFFFF"/>
+  </g>
+
+  <!-- success badge -->
+  <g filter="url(#cardShadow)">
+    <circle cx="1190" cy="315" r="98" fill="#FFFFFF"/>
+    <circle cx="1190" cy="315" r="74" fill="#FFF0F7"/>
+    <path d="M1157 315L1180 338L1224 294" stroke="url(#warmGradient)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- decorative particles -->
+  <g>
+    <circle cx="210" cy="1170" r="12" fill="#16B5FF" fill-opacity="0.65"/>
+    <circle cx="1210" cy="780" r="11" fill="#FF3FA4" fill-opacity="0.62"/>
+    <circle cx="1040" cy="1190" r="14" fill="#FF8A00" fill-opacity="0.62"/>
+    <circle cx="165" cy="650" r="10" fill="#6F2BFF" fill-opacity="0.58"/>
+    <path d="M250 185L266 169M250 169L266 185" stroke="#176BFF" stroke-width="9" stroke-linecap="round"/>
+    <path d="M1160 205L1176 189M1160 189L1176 205" stroke="#FF8A00" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>
