@@ -39,6 +39,7 @@ export default function CompletionScreen() {
       helpSkills: draft.helpSkills.length > 0 ? draft.helpSkills : profile.helpSkills,
       interests: draft.interests.length > 0 ? draft.interests : profile.interests,
       avatarColor: draft.avatarColor ?? profile.avatarColor,
+      ...(draft.avatarUrl ? { avatarUrl: draft.avatarUrl } : {}),
     });
     for (const id of draft.joinedCommunityIds) {
       if (!joinedCommunityIds.includes(id)) toggleJoinedCommunity(id);

@@ -1,15 +1,17 @@
-import React from 'react';
-import { Pressable, StyleSheet, View } from 'react-native';
+import React, { useState } from 'react';
+import { ActivityIndicator, Pressable, StyleSheet, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import { StepScreen } from '@/components/onboarding/StepScreen';
 import { AppText } from '@/components/common/AppText';
 import { Avatar } from '@/components/common/Avatar';
+import { useToast } from '@/components/feedback/Toast';
 import { spacing, radius, minTouchTarget, AppColors } from '@/constants/theme';
 import { useAppTheme } from '@/store/ThemeContext';
 import { uz } from '@/constants/strings';
 import { useOnboarding } from '@/store/OnboardingContext';
 import { useProfile } from '@/store/ProfileContext';
+import { AVATAR_PERMISSION_DENIED } from '@/services/avatarService';
 
 const AVATAR_COLORS = [
   '#1B8A5A', '#2E7CF6', '#C2559B', '#D97E3A', '#7A5FD0',
@@ -21,10 +23,30 @@ export default function ProfilePhotoScreen() {
   const styles = React.useMemo(() => createStyles(colors), [colors]);
   const router = useRouter();
   const { draft, update } = useOnboarding();
-  const { profile } = useProfile();
+  const { profile, pickAndUploadAvatar } = useProfile();
+  const { showToast } = useToast();
+  const [uploading, setUploading] = useState(false);
 
   const selectedColor = draft.avatarColor ?? AVATAR_COLORS[0];
+  const avatarUri = draft.avatarUrl ?? profile.avatarUrl;
   const goNext = () => router.push('/(onboarding)/community-recommendation');
+
+  const handlePickPhoto = async () => {
+    if (uploading) return;
+    setUploading(true);
+    try {
+      const url = await pickAndUploadAvatar();
+      if (url) {
+        update({ avatarUrl: url });
+        showToast('Profil rasmi yuklandi', 'success');
+      }
+    } catch (error) {
+      const denied = error instanceof Error && error.message === AVATAR_PERMISSION_DENIED;
+      showToast(denied ? 'Galereyaga ruxsat berilmadi' : 'Rasmni yuklashda xatolik', 'error');
+    } finally {
+      setUploading(false);
+    }
+  };
 
   return (
     <StepScreen
@@ -36,7 +58,7 @@ export default function ProfilePhotoScreen() {
       scroll
     >
       <View style={styles.preview}>
-        <Avatar name={profile.fullName} color={selectedColor} size="xl" />
+        <Avatar name={profile.fullName} color={selectedColor} size="xl" uri={avatarUri} />
       </View>
 
       <View style={styles.grid}>
@@ -63,9 +85,16 @@ export default function ProfilePhotoScreen() {
       <Pressable
         accessibilityRole="button"
         accessibilityLabel={uz.onboarding.photoPick}
+        accessibilityState={{ disabled: uploading, busy: uploading }}
+        disabled={uploading}
+        onPress={handlePickPhoto}
         style={({ pressed }) => [styles.photoPlaceholder, pressed ? { opacity: 0.7 } : null]}
       >
-        <Ionicons name="camera-outline" size={20} color={colors.textSecondary} />
+        {uploading ? (
+          <ActivityIndicator color={colors.textSecondary} />
+        ) : (
+          <Ionicons name="camera-outline" size={20} color={colors.textSecondary} />
+        )}
         <AppText variant="body" color="textSecondary">
           {uz.onboarding.photoPick}
         </AppText>

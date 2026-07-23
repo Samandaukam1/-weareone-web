@@ -61,12 +61,20 @@ export default function SignUpScreen() {
     setLoading(true);
     const result = await authService.signUp(name.trim(), identifier.trim(), password);
     setLoading(false);
-    if (result.ok) {
-      updateProfile({ fullName: name.trim() });
-      signUp();
-      showToast(uz.auth.signUpTitle);
-      router.replace('/(onboarding)/origin-country');
+    if (!result.ok) {
+      showToast(result.error ?? uz.auth.signUpTitle, 'error');
+      return;
     }
+    updateProfile({ fullName: name.trim() });
+    if (result.needsConfirmation) {
+      // "Confirm email" is enabled: no session yet, so send them to sign in.
+      showToast('Tasdiqlash uchun emailingizni tekshiring', 'info');
+      router.replace('/(public)/sign-in');
+      return;
+    }
+    signUp();
+    showToast(uz.auth.signUpTitle);
+    router.replace('/(onboarding)/origin-country');
   };
 
   return (

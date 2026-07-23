@@ -8,6 +8,7 @@ import { TextField } from '@/components/forms/TextField';
 import { ScreenHeader } from '@/components/navigation/ScreenHeader';
 import { BrandLogo } from '@/components/brand/BrandLogo';
 import { GlassCard } from '@/components/brand/GlassCard';
+import { useToast } from '@/components/feedback/Toast';
 import { spacing, AppColors } from '@/constants/theme';
 import { useAppTheme } from '@/store/ThemeContext';
 import { uz } from '@/constants/strings';
@@ -20,6 +21,7 @@ export default function SignInScreen() {
   const styles = React.useMemo(() => createStyles(colors), [colors]);
   const router = useRouter();
   const { signIn } = useSession();
+  const { showToast } = useToast();
 
   const [identifier, setIdentifier] = useState('');
   const [password, setPassword] = useState('');
@@ -40,6 +42,8 @@ export default function SignInScreen() {
     if (result.ok) {
       signIn();
       router.replace('/(tabs)');
+    } else {
+      showToast(result.error ?? uz.auth.signInTitle, 'error');
     }
   };
 

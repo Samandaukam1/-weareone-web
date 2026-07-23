@@ -11,6 +11,7 @@ export interface OnboardingDraft {
   helpSkills: HelpSkill[];
   interests: string[];
   avatarColor?: string;
+  avatarUrl?: string;
   joinedCommunityIds: string[];
   joinedGroupIds: string[];
 }

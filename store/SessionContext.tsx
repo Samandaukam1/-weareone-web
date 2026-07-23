@@ -1,63 +1,112 @@
-import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
-import { loadJson, saveJson } from './storage';
+import type { Session } from '@supabase/supabase-js';
+import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
+import { supabase } from '@/services/supabase';
 
 interface SessionState {
-  /** True once persisted state has been read — gates the initial redirect. */
+  /** True once the initial Supabase session has been read — gates redirects. */
   hydrated: boolean;
   isAuthenticated: boolean;
   hasOnboarded: boolean;
+  /** False while the onboarding flag is being (re)fetched for a new session. */
+  onboardingResolved: boolean;
+  session: Session | null;
+  userId: string | null;
+  /** Kept for screen compatibility; the auth listener does the real work. */
   signIn: () => void;
+  /** New sign-ups have not onboarded yet. */
   signUp: () => void;
-  completeOnboarding: () => void;
-  signOut: () => void;
+  /** Persist onboarding completion to the profile row. */
+  completeOnboarding: () => Promise<void>;
+  signOut: () => Promise<void>;
 }
 
 const SessionContext = createContext<SessionState | null>(null);
 
-const KEY = 'session';
-
-interface PersistedSession {
-  isAuthenticated: boolean;
-  hasOnboarded: boolean;
+async function fetchOnboarded(userId: string): Promise<boolean> {
+  const { data, error } = await supabase
+    .from('profiles')
+    .select('onboarding_completed')
+    .eq('id', userId)
+    .maybeSingle();
+  if (error) return false;
+  return data?.onboarding_completed ?? false;
 }
 
 export function SessionProvider({ children }: { children: React.ReactNode }) {
   const [hydrated, setHydrated] = useState(false);
-  const [isAuthenticated, setAuthenticated] = useState(false);
-  const [hasOnboarded, setOnboarded] = useState(false);
+  const [session, setSession] = useState<Session | null>(null);
+  const [hasOnboarded, setHasOnboarded] = useState(false);
+  const [onboardingResolved, setOnboardingResolved] = useState(false);
+  const mounted = useRef(true);
 
   useEffect(() => {
-    let cancelled = false;
-    loadJson<PersistedSession>(KEY).then((saved) => {
-      if (cancelled) return;
-      if (saved) {
-        setAuthenticated(saved.isAuthenticated);
-        setOnboarded(saved.hasOnboarded);
+    mounted.current = true;
+
+    const applySession = async (next: Session | null, done?: () => void) => {
+      if (!mounted.current) return;
+      setSession(next);
+      if (next?.user) {
+        setOnboardingResolved(false);
+        const onboarded = await fetchOnboarded(next.user.id);
+        if (!mounted.current) return;
+        setHasOnboarded(onboarded);
+        setOnboardingResolved(true);
+      } else {
+        setHasOnboarded(false);
+        setOnboardingResolved(true);
       }
-      setHydrated(true);
+      done?.();
+    };
+
+    supabase.auth.getSession().then(({ data }) => {
+      void applySession(data.session, () => {
+        if (mounted.current) setHydrated(true);
+      });
     });
+
+    const { data: sub } = supabase.auth.onAuthStateChange((_event, next) => {
+      void applySession(next);
+    });
+
     return () => {
-      cancelled = true;
+      mounted.current = false;
+      sub.subscription.unsubscribe();
     };
   }, []);
 
-  const persist = useCallback((auth: boolean, onboarded: boolean) => {
-    setAuthenticated(auth);
-    setOnboarded(onboarded);
-    void saveJson(KEY, { isAuthenticated: auth, hasOnboarded: onboarded });
+  const completeOnboarding = useCallback(async () => {
+    setHasOnboarded(true);
+    const userId = session?.user?.id;
+    if (!userId) return;
+    await supabase.from('profiles').update({ onboarding_completed: true }).eq('id', userId);
+  }, [session]);
+
+  const signOut = useCallback(async () => {
+    await supabase.auth.signOut();
+    if (mounted.current) {
+      setSession(null);
+      setHasOnboarded(false);
+      setOnboardingResolved(true);
+    }
   }, []);
 
   const value = useMemo<SessionState>(
     () => ({
       hydrated,
-      isAuthenticated,
+      isAuthenticated: !!session,
       hasOnboarded,
-      signIn: () => persist(true, true),
-      signUp: () => persist(true, false),
-      completeOnboarding: () => persist(true, true),
-      signOut: () => persist(false, false),
+      onboardingResolved,
+      session,
+      userId: session?.user?.id ?? null,
+      signIn: () => {},
+      signUp: () => {
+        setHasOnboarded(false);
+        setOnboardingResolved(true);
+      },
+      completeOnboarding,
+      signOut,
     }),
-    [hydrated, isAuthenticated, hasOnboarded, persist],
+    [hydrated, session, hasOnboarded, onboardingResolved, completeOnboarding, signOut],
   );
 
   return <SessionContext.Provider value={value}>{children}</SessionContext.Provider>;
