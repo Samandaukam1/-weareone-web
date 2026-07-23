@@ -78,7 +78,10 @@ export function SessionProvider({ children }: { children: React.ReactNode }) {
     setHasOnboarded(true);
     const userId = session?.user?.id;
     if (!userId) return;
-    await supabase.from('profiles').update({ onboarding_completed: true }).eq('id', userId);
+    // upsert so onboarding still persists even if the profile row is missing.
+    await supabase
+      .from('profiles')
+      .upsert({ id: userId, onboarding_completed: true }, { onConflict: 'id' });
   }, [session]);
 
   const signOut = useCallback(async () => {

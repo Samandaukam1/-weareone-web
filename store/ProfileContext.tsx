@@ -140,10 +140,10 @@ export function ProfileProvider({ children }: { children: React.ReactNode }) {
     if (!userId) return;
     const rowPatch = toRowPatch(patch);
     if (Object.keys(rowPatch).length === 0) return;
+    // upsert (not update) so the row self-creates if the auth trigger was skipped.
     void supabase
       .from('profiles')
-      .update(rowPatch)
-      .eq('id', userId)
+      .upsert({ id: userId, ...rowPatch }, { onConflict: 'id' })
       .then(({ error }) => {
         if (error) console.warn('Profilni saqlashda xatolik:', error.message);
       });
